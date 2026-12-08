@@ -49,7 +49,7 @@
     "log-to-file": "^3.0.3",
     "moment": "^2.31.0",
     "node-cron": "^4.6.0",
-    "pm2": "^7.1.2",
+    "pm2": "^7.1.4",
     "technicalindicators": "^3.1.0",
     "trading-signals": "3.7.0"
   },
@@ -78,7 +78,7 @@
     "jest-extended": "^7.0.0",
     "lint-staged": "^16.4.0",
     "moment-business": "^3.0.1",
-    "prettier": "^3.10.1",
+    "prettier": "^3.10.2",
     "ts-node": "^10.9.2",
     "typescript": "^6.0.3"
   },
